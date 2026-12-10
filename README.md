@@ -51,6 +51,23 @@ connect it **directly** to the hosted server — no install, no local process:
 https://agent.tinyfish.ai/mcp
 ```
 
+### Gemini CLI
+
+This repository is also a Gemini CLI extension that connects to the hosted
+server:
+
+```sh
+gemini extensions install https://github.com/tinyfish-io/tinyfish-mcp-server
+```
+
+Then start `gemini` and run `/mcp auth tinyfish` to sign in. To use an API key
+instead of OAuth:
+
+```sh
+gemini mcp add -s user --transport http tinyfish https://agent.tinyfish.ai/mcp \
+  -H "X-API-Key: $TINYFISH_API_KEY"
+```
+
 Use this package instead when:
 
 - your client only talks to local MCP servers, or
