@@ -1,5 +1,7 @@
 # @tiny-fish/mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tinyfish-io-tinyfish-mcp-server-a0c91290/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tinyfish-io-tinyfish-mcp-server-a0c91290)
+
 [![npm version](https://img.shields.io/npm/v/@tiny-fish/mcp)](https://www.npmjs.com/package/@tiny-fish/mcp)
 
 TinyFish MCP server: web search, page fetching and extraction, browser
