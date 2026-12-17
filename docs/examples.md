@@ -13,19 +13,19 @@ New to TinyFish? Connect your client first with the
 **[MCP Integration guide](https://docs.tinyfish.ai/mcp-integration)**. Every tool and parameter is
 listed in [tools.md](tools.md).
 
-| I want to… | Start with | Cost |
-|---|---|---|
-| Answer a question from the live web | `search` → `fetch_content` | Free |
-| Read, summarize or extract from known URLs | `fetch_content` | Free |
-| Click, fill forms, log in or navigate a site | `run_web_automation` | Per step |
-| Drive a browser myself with Playwright/Puppeteer | `create_browser_session` | Per browser-minute |
-| Get told when a page or topic changes | `create_monitor` | Per completed run |
+| I want to… | Start with |
+|---|---|
+| Answer a question from the live web | `search` → `fetch_content` |
+| Read, summarize or extract from known URLs | `fetch_content` |
+| Click, fill forms, log in or navigate a site | `run_web_automation` |
+| Drive a browser myself with Playwright/Puppeteer | `create_browser_session` |
+| Get told when a page or topic changes | `create_monitor` |
 
 Current rates are on the [MCP Integration](https://docs.tinyfish.ai/mcp-integration#rates) page.
 
 ## Research & grounded answers
 
-Use `search` to find sources, then `fetch_content` to read them. Both are free.
+Use `search` to find sources, then `fetch_content` to read them.
 
 ```text
 What changed in the latest Node.js LTS release? Cite sources.

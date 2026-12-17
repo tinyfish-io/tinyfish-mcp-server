@@ -3,8 +3,8 @@
 [![npm version](https://img.shields.io/npm/v/@tiny-fish/mcp)](https://www.npmjs.com/package/@tiny-fish/mcp)
 
 TinyFish MCP server: web search, page fetching and extraction, browser
-automation and page monitoring for Claude, Cursor, VS Code and any MCP
-client. Search and Fetch are free.
+automation and page monitoring for Claude, Cursor, VS Code, Cline and any MCP
+client.
 
 > **Using Claude or ChatGPT in the browser or desktop app?** Skip the setup and add the official
 > TinyFish plugin for **[Claude](https://claude.ai/directory/tinyfish)** or **[ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_695325bae7348191b58ae9349a963d22)** in one click. It bundles
@@ -44,7 +44,7 @@ signed-in Browser Context Profiles and schedule page and topic Monitors.
 ## Use the hosted server first
 
 If your MCP client supports remote Streamable-HTTP servers (Claude Code,
-Claude Desktop connectors, Cursor, VS Code, and most modern clients do),
+Claude Desktop connectors, Cursor, VS Code, Cline, and most modern clients do),
 connect it **directly** to the hosted server — no install, no local process:
 
 ```text
@@ -149,6 +149,21 @@ directly as a custom connector — prefer that unless you need API-key auth.
   }
 }
 ```
+
+### Cline
+
+Cline can connect to the hosted server directly. In the Cline CLI:
+
+```sh
+cline mcp add tinyfish --transport streamable-http https://agent.tinyfish.ai/mcp
+```
+
+In the Cline VS Code extension, open **MCP Servers → Remote Servers** and add a
+server named `tinyfish` with the URL `https://agent.tinyfish.ai/mcp` and the
+Streamable HTTP transport.
+
+To use an API key instead of OAuth, start `tinyfish-mcp` and use
+`http://127.0.0.1:3711/mcp` as the URL in either of the steps above.
 
 ### Any other client
 
