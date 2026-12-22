@@ -158,9 +158,14 @@ Cline can connect to the hosted server directly. In the Cline CLI:
 cline mcp add tinyfish --transport streamable-http https://agent.tinyfish.ai/mcp
 ```
 
+This opens a short setup wizard. Choose **OAuth** under Authentication and sign
+in to TinyFish in the browser. If the server is already added, run `cline mcp`
+and choose **Authorize OAuth**.
+
 In the Cline VS Code extension, open **MCP Servers → Remote Servers** and add a
 server named `tinyfish` with the URL `https://agent.tinyfish.ai/mcp` and the
-Streamable HTTP transport.
+Streamable HTTP transport. Then expand the server in the list and click
+**Authenticate** to sign in.
 
 To use an API key instead of OAuth, start `tinyfish-mcp` and use
 `http://127.0.0.1:3711/mcp` as the URL in either of the steps above.
