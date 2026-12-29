@@ -25,7 +25,7 @@ Full documentation: **[docs.tinyfish.ai](https://docs.tinyfish.ai)** · Client s
 
 ### `search`
 
-Search the web and get structured results with titles, snippets, and URLs. Filter by recency, date range, country, language or domain, and scope to news or research papers. Free.
+Search the web and get structured results with titles, snippets, and URLs. Filter by recency, date range, country, language or domain, and scope to news or research papers.
 
 <details>
 <summary>Full tool definition</summary>
@@ -54,7 +54,7 @@ Search the web and get structured results with titles, snippets, and URLs. Filte
 
 ### `fetch_content`
 
-Fetch up to 10 web pages in parallel, render JavaScript-heavy sites in a real browser, and extract clean markdown, HTML or JSON. Supports CSS selector scoping, outbound and image links, page metadata for SEO audits, and conditional requests. Free.
+Fetch up to 10 web pages in parallel, render JavaScript-heavy sites in a real browser, and extract clean markdown, HTML or JSON. Supports CSS selector scoping, outbound and image links, page metadata for SEO audits, and conditional requests.
 
 <details>
 <summary>Full tool definition</summary>
