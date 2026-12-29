@@ -1,7 +1,7 @@
 {
   "name": "@tiny-fish/mcp",
   "version": "0.1.0",
-  "description": "TinyFish local MCP server \u2014 reverse proxy to agent.tinyfish.ai/mcp",
+  "description": "TinyFish MCP server: web search, page fetch and web agents for Claude, Cursor, VS Code and any MCP client (local proxy to the hosted server at agent.tinyfish.ai/mcp).",
   "mcpName": "io.github.tinyfish-io/tinyfish-mcp-server",
   "repository": {
     "type": "git",
@@ -17,7 +17,10 @@
     "tinyfish",
     "web-automation",
     "browser-automation",
-    "proxy"
+    "proxy",
+    "web-search",
+    "web-fetch",
+    "web-agent"
   ],
   "author": "TinyFish (https://tinyfish.ai)",
   "type": "module",
