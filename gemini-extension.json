@@ -1,0 +1,11 @@
+{
+  "name": "tinyfish",
+  "version": "0.1.0",
+  "description": "TinyFish hosted MCP: web search, page fetch, browser automation and remote browsers. Sign in with OAuth.",
+  "mcpServers": {
+    "tinyfish": {
+      "type": "http",
+      "url": "https://agent.tinyfish.ai/mcp"
+    }
+  }
+}
